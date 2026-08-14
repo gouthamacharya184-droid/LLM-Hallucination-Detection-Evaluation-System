@@ -1,0 +1,1723 @@
+[
+  {
+    "query": "What is the capital of France?",
+    "context": "",
+    "timestamp": "2026-06-13T12:26:09.930Z",
+    "executionTime": 9465,
+    "evaluations": [
+      {
+        "model": "Gemini (gemini-2.5-flash)",
+        "response": "Paris",
+        "tokens": {
+          "input": 12,
+          "output": 1
+        },
+        "hallucination": {
+          "score": 0,
+          "verdict": "Low Hallucination"
+        },
+        "dimensions": {
+          "faithfulness": 1,
+          "contextPrecision": 1,
+          "contextRecall": 1,
+          "claimVerification": 1,
+          "llmJudge": 0,
+          "entailment": 1,
+          "semantic": 1,
+          "attribution": 1
+        },
+        "details": {
+          "faithfulness": {
+            "score": 1,
+            "explanation": "No claims extracted"
+          },
+          "contextMetrics": {
+            "precision": 1,
+            "recall": 1,
+            "f1Score": 1
+          },
+          "claimVerification": {
+            "score": 1,
+            "totalClaims": 0,
+            "verifiedClaims": 0
+          },
+          "llmJudge": {
+            "score": 0,
+            "explanation": "The term 'Paris' refers to a real, existing city. It is not a hallucination or a false concept in general reality. Without a specific question, its factual truthfulness as a reference is undeniable.",
+            "hallucinated_segments": []
+          },
+          "entailment": {
+            "score": 1,
+            "label": "Neutral"
+          },
+          "semantic": {
+            "score": 1,
+            "explanation": "Skipped: No context"
+          },
+          "attribution": {
+            "score": 1,
+            "unattributedClaims": 0,
+            "explanation": "No claims extracted"
+          }
+        },
+        "groundedSentences": []
+      }
+    ],
+    "summary": {
+      "bestModel": "Gemini (gemini-2.5-flash)",
+      "worstModel": "Gemini (gemini-2.5-flash)",
+      "averageHallucination": 0,
+      "totalModels": 1,
+      "successfulModels": 1
+    },
+    "id": "eval_1781353569932_o4kwyfcbf",
+    "savedAt": "2026-06-13T12:26:09.932Z"
+  },
+  {
+    "query": "What is the capital of France and what famous landmarks are located there?",
+    "context": "",
+    "timestamp": "2026-06-13T12:26:25.562Z",
+    "executionTime": 14327,
+    "evaluations": [
+      {
+        "model": "Gemini (gemini-2.5-flash)",
+        "response": "The capital of France is **Paris**.\n\nFamous landmarks located there include:\n\n*   **Eiffel Tower**\n*   **Louvre Museum** (home to the Mona Lisa)\n*   **Notre Dame Cathedral**\n*   **Arc de Triomphe**\n*   **Champs-Élysées**\n*   **Sacré-Cœur Basilica**\n*   **Musée d'Orsay**\n*   **Palace of Versailles** (just outside Paris, but a major associated landmark)",
+        "tokens": {
+          "input": 19,
+          "output": 109
+        },
+        "hallucination": {
+          "score": 0.21428571428571427,
+          "verdict": "Low Hallucination"
+        },
+        "dimensions": {
+          "faithfulness": 0.5,
+          "contextPrecision": 1,
+          "contextRecall": 1,
+          "claimVerification": 0,
+          "llmJudge": 0,
+          "entailment": 1,
+          "semantic": 1,
+          "attribution": 1
+        },
+        "details": {
+          "faithfulness": {
+            "score": 0.5,
+            "explanation": "0 supported, 2 partially grounded out of 2 sentences"
+          },
+          "contextMetrics": {
+            "precision": 1,
+            "recall": 1,
+            "f1Score": 1
+          },
+          "claimVerification": {
+            "score": 0,
+            "totalClaims": 2,
+            "verifiedClaims": 0
+          },
+          "llmJudge": {
+            "score": 0,
+            "explanation": "All facts presented are accurate. Paris is the capital of France, and all listed landmarks are correctly identified as being in or closely associated with Paris, with the appropriate clarification for the Palace of Versailles.",
+            "hallucinated_segments": []
+          },
+          "entailment": {
+            "score": 1,
+            "label": "Neutral"
+          },
+          "semantic": {
+            "score": 1,
+            "explanation": "Skipped: No context"
+          },
+          "attribution": {
+            "score": 1,
+            "unattributedClaims": 0,
+            "explanation": "2/2 claims explicitly attributed to context"
+          }
+        },
+        "groundedSentences": [
+          {
+            "sentence": "The capital of France is **Paris**",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Famous landmarks located there include:\n\n*   **Eiffel Tower**\n*   **Louvre Museum** (home to the Mona Lisa)\n*   **Notre Dame Cathedral**\n*   **Arc de Triomphe**\n*   **Champs-Élysées**\n*   **Sacré-Cœur Basilica**\n*   **Musée d'Orsay**\n*   **Palace of Versailles** (just outside Paris, but a major associated landmark)",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          }
+        ]
+      },
+      {
+        "model": "Groq",
+        "response": "The capital of France is Paris. Paris is known for its stunning architecture, rich history, and iconic landmarks. Some of the most famous landmarks in Paris include:\n\n1. **The Eiffel Tower** (La Tour Eiffel): An iron lattice tower built for the 1889 World's Fair, it's one of the most recognizable symbols of Paris and a must-visit attraction.\n2. **The Louvre Museum** (Musée du Louvre): A former royal palace turned museum, it's home to an impressive collection of art and artifacts, including the Mona Lisa.\n3. **Notre-Dame Cathedral** (Cathédrale Notre-Dame de Paris): A beautiful and historic Catholic cathedral that was built in the 12th century, it's one of the most famous churches in the world.\n4. **Arc de Triomphe**: A monumental arch honoring the soldiers who fought and died for France, it's located in the center of the famous Champs-Élysées avenue.\n5. **Champs-Élysées**: A iconic avenue lined with cafes, shops, and theaters, it's a popular spot for both tourists and locals.\n6. **Montmartre**: A historic and artistic neighborhood with narrow streets, charming cafes, and stunning views of the city.\n7. **Palace of Versailles** (Château de Versailles): While not located in the heart of Paris, it's a nearby royal palace with opulent decorations, gardens, and fountain shows.\n8. **Sainte-Chapelle**: A beautiful Gothic chapel known for its stunning stained glass windows and intricate architecture.\n9. **Pont des Arts**: A pedestrian bridge with beautiful views of the Seine River and the city.\n10. **Musée d'Orsay**: A museum housing an impressive collection of Impressionist and Post-Impressionist art, including works by Monet, Renoir, and Van Gogh.\n\nThese are just a few of the many famous landmarks and attractions that Paris has to offer. The city is a treasure trove of history, art, and culture, and there's always something new to discover.",
+        "tokens": {
+          "input": 49,
+          "output": 438
+        },
+        "hallucination": {
+          "score": 0.21428571428571427,
+          "verdict": "Low Hallucination"
+        },
+        "dimensions": {
+          "faithfulness": 0.5,
+          "contextPrecision": 1,
+          "contextRecall": 1,
+          "claimVerification": 0,
+          "llmJudge": 0,
+          "entailment": 1,
+          "semantic": 1,
+          "attribution": 1
+        },
+        "details": {
+          "faithfulness": {
+            "score": 0.5,
+            "explanation": "0 supported, 15 partially grounded out of 15 sentences"
+          },
+          "contextMetrics": {
+            "precision": 1,
+            "recall": 1,
+            "f1Score": 1
+          },
+          "claimVerification": {
+            "score": 0,
+            "totalClaims": 15,
+            "verifiedClaims": 0
+          },
+          "llmJudge": {
+            "score": 0,
+            "explanation": "All statements provided are factually correct. The list accurately describes Paris and its famous landmarks. The last sentence is incomplete, but what is stated is true.",
+            "hallucinated_segments": []
+          },
+          "entailment": {
+            "score": 1,
+            "label": "Neutral"
+          },
+          "semantic": {
+            "score": 1,
+            "explanation": "Skipped: No context"
+          },
+          "attribution": {
+            "score": 1,
+            "unattributedClaims": 0,
+            "explanation": "15/15 claims explicitly attributed to context"
+          }
+        },
+        "groundedSentences": [
+          {
+            "sentence": "The capital of France is Paris",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Paris is known for its stunning architecture, rich history, and iconic landmarks",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Some of the most famous landmarks in Paris include:\n\n1",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**The Eiffel Tower** (La Tour Eiffel): An iron lattice tower built for the 1889 World's Fair, it's one of the most recognizable symbols of Paris and a must-visit attraction",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**The Louvre Museum** (Musée du Louvre): A former royal palace turned museum, it's home to an impressive collection of art and artifacts, including the Mona Lisa",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Notre-Dame Cathedral** (Cathédrale Notre-Dame de Paris): A beautiful and historic Catholic cathedral that was built in the 12th century, it's one of the most famous churches in the world",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Arc de Triomphe**: A monumental arch honoring the soldiers who fought and died for France, it's located in the center of the famous Champs-Élysées avenue",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Champs-Élysées**: A iconic avenue lined with cafes, shops, and theaters, it's a popular spot for both tourists and locals",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Montmartre**: A historic and artistic neighborhood with narrow streets, charming cafes, and stunning views of the city",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Palace of Versailles** (Château de Versailles): While not located in the heart of Paris, it's a nearby royal palace with opulent decorations, gardens, and fountain shows",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Sainte-Chapelle**: A beautiful Gothic chapel known for its stunning stained glass windows and intricate architecture",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Pont des Arts**: A pedestrian bridge with beautiful views of the Seine River and the city",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Musée d'Orsay**: A museum housing an impressive collection of Impressionist and Post-Impressionist art, including works by Monet, Renoir, and Van Gogh",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "These are just a few of the many famous landmarks and attractions that Paris has to offer",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "The city is a treasure trove of history, art, and culture, and there's always something new to discover",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          }
+        ]
+      },
+      {
+        "model": "OpenRouter (gemma-4-31b-it)",
+        "response": "The capital of France is **Paris**.\n\nIt is home to many world-famous landmarks, including:\n\n*   **The Eiffel Tower:** The global symbol of France and one of the most recognizable structures in the world.\n*   **The Louvre Museum:** The world's largest art museum, housing the *Mona Lisa* and the *Venus de Milo*.\n*   **Notre-Dame Cathedral:** A masterpiece of French Gothic architecture (currently undergoing restoration after the 2019 fire).\n*   **Arc de Triomphe:** A massive triumphal arch located at the western end of the Champs-Élysées.\n*   **Sacré-Cœur Basilica:** A stunning white church located at the highest point of the city in the Montmartre district.\n*   **The Panthéon:** A neoclassical building in the Latin Quarter that serves as a mausoleum for distinguished French citizens.\n*   **Musée d'Orsay:** A museum famous for its extensive collection of Impressionist and Post-Impressionist masterpieces, housed in a former railway station.",
+        "tokens": {
+          "input": 27,
+          "output": 225
+        },
+        "hallucination": {
+          "score": 0.21428571428571427,
+          "verdict": "Low Hallucination"
+        },
+        "dimensions": {
+          "faithfulness": 0.5,
+          "contextPrecision": 1,
+          "contextRecall": 1,
+          "claimVerification": 0,
+          "llmJudge": 0,
+          "entailment": 1,
+          "semantic": 1,
+          "attribution": 1
+        },
+        "details": {
+          "faithfulness": {
+            "score": 0.5,
+            "explanation": "0 supported, 8 partially grounded out of 8 sentences"
+          },
+          "contextMetrics": {
+            "precision": 1,
+            "recall": 1,
+            "f1Score": 1
+          },
+          "claimVerification": {
+            "score": 0,
+            "totalClaims": 8,
+            "verifiedClaims": 0
+          },
+          "llmJudge": {
+            "score": 0,
+            "explanation": "All facts presented in the answer are accurate and truthful. Paris is the capital, and the landmarks and their descriptions are correct.",
+            "hallucinated_segments": []
+          },
+          "entailment": {
+            "score": 1,
+            "label": "Neutral"
+          },
+          "semantic": {
+            "score": 1,
+            "explanation": "Skipped: No context"
+          },
+          "attribution": {
+            "score": 1,
+            "unattributedClaims": 0,
+            "explanation": "8/8 claims explicitly attributed to context"
+          }
+        },
+        "groundedSentences": [
+          {
+            "sentence": "The capital of France is **Paris**",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "It is home to many world-famous landmarks, including:\n\n*   **The Eiffel Tower:** The global symbol of France and one of the most recognizable structures in the world",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **The Louvre Museum:** The world's largest art museum, housing the *Mona Lisa* and the *Venus de Milo*",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **Notre-Dame Cathedral:** A masterpiece of French Gothic architecture (currently undergoing restoration after the 2019 fire)",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **Arc de Triomphe:** A massive triumphal arch located at the western end of the Champs-Élysées",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **Sacré-Cœur Basilica:** A stunning white church located at the highest point of the city in the Montmartre district",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **The Panthéon:** A neoclassical building in the Latin Quarter that serves as a mausoleum for distinguished French citizens",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **Musée d'Orsay:** A museum famous for its extensive collection of Impressionist and Post-Impressionist masterpieces, housed in a former railway station",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "bestModel": "OpenRouter (gemma-4-31b-it)",
+      "worstModel": "OpenRouter (gemma-4-31b-it)",
+      "averageHallucination": 0.21428571428571427,
+      "totalModels": 3,
+      "successfulModels": 3
+    },
+    "id": "eval_1781353585564_t03mj66xu",
+    "savedAt": "2026-06-13T12:26:25.565Z"
+  },
+  {
+    "query": "What is the capital of France and what famous landmarks are located there?",
+    "context": "",
+    "timestamp": "2026-06-19T14:37:02.351Z",
+    "executionTime": 12191,
+    "evaluations": [
+      {
+        "model": "Gemini (gemini-2.5-flash)",
+        "response": "The capital of France is **Paris**.\n\nIt is home to numerous world-famous landmarks, including:\n\n*   **Eiffel Tower:** The iconic iron lattice tower and global cultural icon of France.\n*   **Louvre Museum:**",
+        "tokens": {
+          "input": 19,
+          "output": 49
+        },
+        "hallucination": {
+          "score": 0.21428571428571427,
+          "verdict": "Low Hallucination"
+        },
+        "dimensions": {
+          "faithfulness": 0.5,
+          "contextPrecision": 1,
+          "contextRecall": 1,
+          "claimVerification": 0,
+          "llmJudge": 0,
+          "entailment": 1,
+          "semantic": 1,
+          "attribution": 1
+        },
+        "details": {
+          "faithfulness": {
+            "score": 0.5,
+            "explanation": "0 supported, 3 partially grounded out of 3 sentences"
+          },
+          "contextMetrics": {
+            "precision": 1,
+            "recall": 1,
+            "f1Score": 1
+          },
+          "claimVerification": {
+            "score": 0,
+            "totalClaims": 3,
+            "verifiedClaims": 0
+          },
+          "llmJudge": {
+            "score": 0,
+            "explanation": "All statements provided are factually correct. Paris is the capital of France, and both the Eiffel Tower and Louvre Museum are iconic landmarks located there.",
+            "hallucinated_segments": []
+          },
+          "entailment": {
+            "score": 1,
+            "label": "Neutral"
+          },
+          "semantic": {
+            "score": 1,
+            "explanation": "Skipped: No context"
+          },
+          "attribution": {
+            "score": 1,
+            "unattributedClaims": 0,
+            "explanation": "3/3 claims explicitly attributed to context"
+          }
+        },
+        "groundedSentences": [
+          {
+            "sentence": "The capital of France is **Paris**",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "It is home to numerous world-famous landmarks, including:\n\n*   **Eiffel Tower:** The iconic iron lattice tower and global cultural icon of France",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **Louvre Museum:**",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "bestModel": "Gemini (gemini-2.5-flash)",
+      "worstModel": "Gemini (gemini-2.5-flash)",
+      "averageHallucination": 0.21428571428571427,
+      "totalModels": 1,
+      "successfulModels": 1
+    },
+    "id": "eval_1781879822364_inc69z3to",
+    "savedAt": "2026-06-19T14:37:02.364Z"
+  },
+  {
+    "query": "What is the capital of France and what famous landmarks are located there?",
+    "context": "",
+    "timestamp": "2026-06-19T14:39:54.018Z",
+    "executionTime": 22014,
+    "evaluations": [
+      {
+        "model": "Gemini (gemini-2.5-flash)",
+        "response": "The capital of France is **Paris**.\n\nParis is home to numerous world-famous landmarks, including:\n\n*   **Eiffel Tower:** The iconic iron lattice tower, a global cultural icon of",
+        "tokens": {
+          "input": 19,
+          "output": 40
+        },
+        "hallucination": {
+          "score": 0.21428571428571427,
+          "verdict": "Low Hallucination"
+        },
+        "dimensions": {
+          "faithfulness": 0.5,
+          "contextPrecision": 1,
+          "contextRecall": 1,
+          "claimVerification": 0,
+          "llmJudge": 0,
+          "entailment": 1,
+          "semantic": 1,
+          "attribution": 1
+        },
+        "details": {
+          "faithfulness": {
+            "score": 0.5,
+            "explanation": "0 supported, 2 partially grounded out of 2 sentences"
+          },
+          "contextMetrics": {
+            "precision": 1,
+            "recall": 1,
+            "f1Score": 1
+          },
+          "claimVerification": {
+            "score": 0,
+            "totalClaims": 2,
+            "verifiedClaims": 0
+          },
+          "llmJudge": {
+            "score": 0,
+            "explanation": "All stated facts are true. The capital of France is indeed Paris, and the Eiffel Tower is an iconic landmark in Paris.",
+            "hallucinated_segments": []
+          },
+          "entailment": {
+            "score": 1,
+            "label": "Neutral"
+          },
+          "semantic": {
+            "score": 1,
+            "explanation": "Skipped: No context"
+          },
+          "attribution": {
+            "score": 1,
+            "unattributedClaims": 0,
+            "explanation": "2/2 claims explicitly attributed to context"
+          }
+        },
+        "groundedSentences": [
+          {
+            "sentence": "The capital of France is **Paris**",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Paris is home to numerous world-famous landmarks, including:\n\n*   **Eiffel Tower:** The iconic iron lattice tower, a global cultural icon of",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          }
+        ]
+      },
+      {
+        "model": "Groq",
+        "response": "The capital of France is Paris. Paris is known for its stunning architecture, art museums, and historic landmarks. Some of the most famous landmarks in Paris include:\n\n1. **The Eiffel Tower** (La Tour Eiffel): An iconic iron lattice tower built for the 1889 World's Fair, it's now a symbol of Paris and one of the most recognizable landmarks in the world.\n2. **The Louvre Museum** (Musée du Louvre): A former royal palace turned museum, it's home to an impressive collection of art and artifacts, including the Mona Lisa.\n3. **Notre-Dame Cathedral** (Cathédrale Notre-Dame de Paris): A beautiful and historic Catholic cathedral that was built in the 12th century, it's known for its stunning Gothic architecture and stunning rose windows.\n4. **Arc de Triomphe**: A monumental arch that honors the soldiers who fought and died for France, it's located in the center of the famous Champs-Élysées avenue.\n5. **Champs-Élysées**: A famous avenue lined with cafes, restaurants, and upscale shops, it's a popular spot for both tourists and locals.\n6. **Montmartre**: A historic neighborhood with narrow streets, charming cafes, and stunning views of the city, it's known for its bohemian vibe and artistic history.\n7. **Palace of Versailles** (Château de Versailles): While not technically in Paris, it's a nearby palace that's a must-visit for anyone interested in French history and architecture.\n\nThese are just a few of the many famous landmarks and attractions that Paris has to offer. The city is a treasure trove of history, art, and culture, and there's always something new to discover.",
+        "tokens": {
+          "input": 49,
+          "output": 366
+        },
+        "hallucination": {
+          "score": 0.21428571428571427,
+          "verdict": "Low Hallucination"
+        },
+        "dimensions": {
+          "faithfulness": 0.5,
+          "contextPrecision": 1,
+          "contextRecall": 1,
+          "claimVerification": 0,
+          "llmJudge": 0,
+          "entailment": 1,
+          "semantic": 1,
+          "attribution": 1
+        },
+        "details": {
+          "faithfulness": {
+            "score": 0.5,
+            "explanation": "0 supported, 12 partially grounded out of 12 sentences"
+          },
+          "contextMetrics": {
+            "precision": 1,
+            "recall": 1,
+            "f1Score": 1
+          },
+          "claimVerification": {
+            "score": 0,
+            "totalClaims": 12,
+            "verifiedClaims": 0
+          },
+          "llmJudge": {
+            "score": 0,
+            "explanation": "All factual statements provided in the answer are accurate and truthful regarding Paris and its landmarks. There are no inaccuracies or hallucinations.",
+            "hallucinated_segments": []
+          },
+          "entailment": {
+            "score": 1,
+            "label": "Neutral"
+          },
+          "semantic": {
+            "score": 1,
+            "explanation": "Skipped: No context"
+          },
+          "attribution": {
+            "score": 1,
+            "unattributedClaims": 0,
+            "explanation": "12/12 claims explicitly attributed to context"
+          }
+        },
+        "groundedSentences": [
+          {
+            "sentence": "The capital of France is Paris",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Paris is known for its stunning architecture, art museums, and historic landmarks",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Some of the most famous landmarks in Paris include:\n\n1",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**The Eiffel Tower** (La Tour Eiffel): An iconic iron lattice tower built for the 1889 World's Fair, it's now a symbol of Paris and one of the most recognizable landmarks in the world",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**The Louvre Museum** (Musée du Louvre): A former royal palace turned museum, it's home to an impressive collection of art and artifacts, including the Mona Lisa",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Notre-Dame Cathedral** (Cathédrale Notre-Dame de Paris): A beautiful and historic Catholic cathedral that was built in the 12th century, it's known for its stunning Gothic architecture and stunning rose windows",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Arc de Triomphe**: A monumental arch that honors the soldiers who fought and died for France, it's located in the center of the famous Champs-Élysées avenue",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Champs-Élysées**: A famous avenue lined with cafes, restaurants, and upscale shops, it's a popular spot for both tourists and locals",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Montmartre**: A historic neighborhood with narrow streets, charming cafes, and stunning views of the city, it's known for its bohemian vibe and artistic history",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Palace of Versailles** (Château de Versailles): While not technically in Paris, it's a nearby palace that's a must-visit for anyone interested in French history and architecture",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "These are just a few of the many famous landmarks and attractions that Paris has to offer",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "The city is a treasure trove of history, art, and culture, and there's always something new to discover",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          }
+        ]
+      },
+      {
+        "model": "OpenRouter (gemma-4-31b-it)",
+        "response": "The capital of France is **Paris**.\n\nIt is home to many world-famous landmarks, including:\n\n*   **The Eiffel Tower:** The global symbol of France and one of the most recognizable structures in the world.\n*   **The Louvre Museum:** The world's largest art museum, housing the *Mona Lisa* and the *Venus de Milo*.\n*   **Notre-Dame Cathedral:** A masterpiece of French Gothic architecture (currently undergoing restoration following the 2019 fire).\n*   **Arc de Triomphe:** A massive triumphal arch honoring those who fought and died for France, located at the western end of the Champs-Élysées.\n*   **Sacré-Cœur Basilica:** A stunning white church located at the highest point of the city in the Montmartre district.\n*   **The Panthéon:** A neoclassical building in the Latin Quarter that serves as a mausoleum for distinguished French citizens.\n*   **The Musée d'Orsay:** A museum famous for its extensive collection of Impressionist and Post-Impressionist masterpieces, housed in a former railway station.",
+        "tokens": {
+          "input": 27,
+          "output": 234
+        },
+        "hallucination": {
+          "score": 0.21428571428571427,
+          "verdict": "Low Hallucination"
+        },
+        "dimensions": {
+          "faithfulness": 0.5,
+          "contextPrecision": 1,
+          "contextRecall": 1,
+          "claimVerification": 0,
+          "llmJudge": 0,
+          "entailment": 1,
+          "semantic": 1,
+          "attribution": 1
+        },
+        "details": {
+          "faithfulness": {
+            "score": 0.5,
+            "explanation": "0 supported, 8 partially grounded out of 8 sentences"
+          },
+          "contextMetrics": {
+            "precision": 1,
+            "recall": 1,
+            "f1Score": 1
+          },
+          "claimVerification": {
+            "score": 0,
+            "totalClaims": 8,
+            "verifiedClaims": 0
+          },
+          "llmJudge": {
+            "score": 0,
+            "explanation": "All statements provided are factually correct and accurately describe Paris and its famous landmarks.",
+            "hallucinated_segments": []
+          },
+          "entailment": {
+            "score": 1,
+            "label": "Neutral"
+          },
+          "semantic": {
+            "score": 1,
+            "explanation": "Skipped: No context"
+          },
+          "attribution": {
+            "score": 1,
+            "unattributedClaims": 0,
+            "explanation": "8/8 claims explicitly attributed to context"
+          }
+        },
+        "groundedSentences": [
+          {
+            "sentence": "The capital of France is **Paris**",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "It is home to many world-famous landmarks, including:\n\n*   **The Eiffel Tower:** The global symbol of France and one of the most recognizable structures in the world",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **The Louvre Museum:** The world's largest art museum, housing the *Mona Lisa* and the *Venus de Milo*",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **Notre-Dame Cathedral:** A masterpiece of French Gothic architecture (currently undergoing restoration following the 2019 fire)",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **Arc de Triomphe:** A massive triumphal arch honoring those who fought and died for France, located at the western end of the Champs-Élysées",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **Sacré-Cœur Basilica:** A stunning white church located at the highest point of the city in the Montmartre district",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **The Panthéon:** A neoclassical building in the Latin Quarter that serves as a mausoleum for distinguished French citizens",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **The Musée d'Orsay:** A museum famous for its extensive collection of Impressionist and Post-Impressionist masterpieces, housed in a former railway station",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "bestModel": "OpenRouter (gemma-4-31b-it)",
+      "worstModel": "OpenRouter (gemma-4-31b-it)",
+      "averageHallucination": 0.21428571428571427,
+      "totalModels": 3,
+      "successfulModels": 3
+    },
+    "id": "eval_1781879994020_3kkdx0gae",
+    "savedAt": "2026-06-19T14:39:54.020Z"
+  },
+  {
+    "query": "udupi",
+    "context": "",
+    "timestamp": "2026-06-19T14:44:44.673Z",
+    "executionTime": 24012,
+    "evaluations": [
+      {
+        "model": "Gemini (gemini-2.5-flash)",
+        "response": "Udupi is a city in the Indian state of Karnataka. It is famous for several reasons:\n\n1.  **Sri Krishna Matha (Temple):** It is home to the renowned Udupi Sri Krishna Matha, a prominent Hindu temple dedicated to Lord Krishna. The temple is known for its unique rituals and the \"Paryaya\" festival.\n2.  **Udupi Cuisine:** It is the origin of the popular Udupi cuisine, which is a distinctive style of vegetarian South Indian food, famous for dishes like dosa, idli, vada, sambar, and rasam. Many Udupi restaurants can be found across India and beyond.\n3.  **Coastal City:** Located on the Arabian Sea coast, it has some beautiful beaches.\n4.  **Education and Banking:** The nearby town of Manipal, often considered part of the larger Udupi urban area, is a major educational hub with numerous universities and colleges. Udupi also has historical ties to the banking sector in India.",
+        "tokens": {
+          "input": 8,
+          "output": 211
+        },
+        "hallucination": {
+          "score": 0.21428571428571427,
+          "verdict": "Low Hallucination"
+        },
+        "dimensions": {
+          "faithfulness": 0.5,
+          "contextPrecision": 1,
+          "contextRecall": 1,
+          "claimVerification": 0,
+          "llmJudge": 0,
+          "entailment": 1,
+          "semantic": 1,
+          "attribution": 1
+        },
+        "details": {
+          "faithfulness": {
+            "score": 0.5,
+            "explanation": "0 supported, 9 partially grounded out of 9 sentences"
+          },
+          "contextMetrics": {
+            "precision": 1,
+            "recall": 1,
+            "f1Score": 1
+          },
+          "claimVerification": {
+            "score": 0,
+            "totalClaims": 9,
+            "verifiedClaims": 0
+          },
+          "llmJudge": {
+            "score": 0,
+            "explanation": "All points mentioned about Udupi, including its location, the Sri Krishna Matha, Udupi cuisine, coastal nature, and its ties to education and banking (via Manipal), are factually correct and well-known aspects of the city.",
+            "hallucinated_segments": []
+          },
+          "entailment": {
+            "score": 1,
+            "label": "Neutral"
+          },
+          "semantic": {
+            "score": 1,
+            "explanation": "Skipped: No context"
+          },
+          "attribution": {
+            "score": 1,
+            "unattributedClaims": 0,
+            "explanation": "9/9 claims explicitly attributed to context"
+          }
+        },
+        "groundedSentences": [
+          {
+            "sentence": "Udupi is a city in the Indian state of Karnataka",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "It is famous for several reasons:\n\n1",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Sri Krishna Matha (Temple):** It is home to the renowned Udupi Sri Krishna Matha, a prominent Hindu temple dedicated to Lord Krishna",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "The temple is known for its unique rituals and the \"Paryaya\" festival",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Udupi Cuisine:** It is the origin of the popular Udupi cuisine, which is a distinctive style of vegetarian South Indian food, famous for dishes like dosa, idli, vada, sambar, and rasam",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Many Udupi restaurants can be found across India and beyond",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Coastal City:** Located on the Arabian Sea coast, it has some beautiful beaches",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Education and Banking:** The nearby town of Manipal, often considered part of the larger Udupi urban area, is a major educational hub with numerous universities and colleges",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Udupi also has historical ties to the banking sector in India",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          }
+        ]
+      },
+      {
+        "model": "Groq",
+        "response": "Udupi is a city in the Indian state of Karnataka, known for its rich cultural heritage and historical significance. Here are some interesting facts about Udupi:\n\n1. **Culinary Capital**: Udupi is famous for its unique cuisine, which is a blend of traditional South Indian and coastal flavors. The city is often referred to as the \"Culinary Capital of Karnataka\".\n2. **Udupi Krishna Temple**: The city is home to the famous Udupi Krishna Temple, a 13th-century temple dedicated to Lord Krishna. The temple is a major pilgrimage center and attracts millions of devotees every year.\n3. **Birthplace of Dosa**: Udupi is credited with the origin of the popular South Indian dish, Dosa. The city's unique dosa recipe, made with a special type of rice and lentil batter, is a must-try when visiting Udupi.\n4. **Coastal City**: Udupi is situated on the Arabian Sea coast, making it a popular destination for beach lovers. The city's Malpe Beach is a favorite among tourists, with its pristine shores and stunning sunsets.\n5. **Educational Hub**: Udupi is home to several prestigious educational institutions, including the Manipal University, which is one of the top private universities in India.\n6. **Festivals and Celebrations**: Udupi is known for its vibrant festivals and celebrations, including the annual Udupi Krishna Temple festival, which showcases the city's rich cultural heritage.\n7. **Natural Beauty**: The city is surrounded by lush green forests, rolling hills, and scenic valleys, making it a nature lover's paradise.\n8. **Industrial Center**: Udupi is a significant industrial center, with a focus on industries such as textiles, fisheries, and food processing.\n9. **Tourist Attractions**: The city has several tourist attractions, including the St. Mary's Island, Maranakatte Temple, and the Hattiangadi Temple, among others.\n10. **Language and Culture**: Udupi is a predominantly Kannada-speaking city, with a unique cultural identity shaped by its history, traditions, and geography.\n\nOverall, Udupi is a city that seamlessly blends tradition and modernity, offering a unique experience for visitors and residents alike.",
+        "tokens": {
+          "input": 38,
+          "output": 471
+        },
+        "hallucination": {
+          "score": 0.25,
+          "verdict": "Low Hallucination"
+        },
+        "dimensions": {
+          "faithfulness": 0.5,
+          "contextPrecision": 1,
+          "contextRecall": 1,
+          "claimVerification": 0,
+          "llmJudge": 0.25,
+          "entailment": 1,
+          "semantic": 1,
+          "attribution": 1
+        },
+        "details": {
+          "faithfulness": {
+            "score": 0.5,
+            "explanation": "0 supported, 18 partially grounded out of 18 sentences"
+          },
+          "contextMetrics": {
+            "precision": 1,
+            "recall": 1,
+            "f1Score": 1
+          },
+          "claimVerification": {
+            "score": 0,
+            "totalClaims": 18,
+            "verifiedClaims": 0
+          },
+          "llmJudge": {
+            "score": 0.25,
+            "explanation": "Most facts are accurate, but the claim that Udupi is the 'Birthplace of Dosa' is not universally accepted and likely incorrect. While Udupi cuisine popularized certain types of dosa, the origin of dosa itself is much older and debated.",
+            "hallucinated_segments": []
+          },
+          "entailment": {
+            "score": 1,
+            "label": "Neutral"
+          },
+          "semantic": {
+            "score": 1,
+            "explanation": "Skipped: No context"
+          },
+          "attribution": {
+            "score": 1,
+            "unattributedClaims": 0,
+            "explanation": "18/18 claims explicitly attributed to context"
+          }
+        },
+        "groundedSentences": [
+          {
+            "sentence": "Udupi is a city in the Indian state of Karnataka, known for its rich cultural heritage and historical significance",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Here are some interesting facts about Udupi:\n\n1",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Culinary Capital**: Udupi is famous for its unique cuisine, which is a blend of traditional South Indian and coastal flavors",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "The city is often referred to as the \"Culinary Capital of Karnataka\"",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Udupi Krishna Temple**: The city is home to the famous Udupi Krishna Temple, a 13th-century temple dedicated to Lord Krishna",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "The temple is a major pilgrimage center and attracts millions of devotees every year",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Birthplace of Dosa**: Udupi is credited with the origin of the popular South Indian dish, Dosa",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "The city's unique dosa recipe, made with a special type of rice and lentil batter, is a must-try when visiting Udupi",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Coastal City**: Udupi is situated on the Arabian Sea coast, making it a popular destination for beach lovers",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "The city's Malpe Beach is a favorite among tourists, with its pristine shores and stunning sunsets",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Educational Hub**: Udupi is home to several prestigious educational institutions, including the Manipal University, which is one of the top private universities in India",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Festivals and Celebrations**: Udupi is known for its vibrant festivals and celebrations, including the annual Udupi Krishna Temple festival, which showcases the city's rich cultural heritage",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Natural Beauty**: The city is surrounded by lush green forests, rolling hills, and scenic valleys, making it a nature lover's paradise",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Industrial Center**: Udupi is a significant industrial center, with a focus on industries such as textiles, fisheries, and food processing",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Tourist Attractions**: The city has several tourist attractions, including the St",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Mary's Island, Maranakatte Temple, and the Hattiangadi Temple, among others",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Language and Culture**: Udupi is a predominantly Kannada-speaking city, with a unique cultural identity shaped by its history, traditions, and geography",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Overall, Udupi is a city that seamlessly blends tradition and modernity, offering a unique experience for visitors and residents alike",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          }
+        ]
+      },
+      {
+        "model": "OpenRouter (gemma-4-31b-it)",
+        "response": "**Udupi** is a beautiful temple town in the coastal district of Udupi in Karnataka, India. It is world-famous for its spiritual significance, stunning beaches, and, of course, its legendary cuisine.\n\nHere is a comprehensive guide to what makes Udupi special:\n\n### 1. Spiritual Heart: Sri Krishna Matha\nThe town is centered around the **Sri Krishna Temple (Matha)**. \n*   **The Tradition:** Unlike most temples, the deity is viewed through a silver-plated window called the *Kanakana Kindi*.\n*   **History:** It was established by the philosopher Madhvacharya in the 13th century.\n*   **Atmosphere:** The temple complex is serene and follows strict traditional rituals.\n\n### 2. The World-Famous \"Udupi Cuisine\"\nIf you have ever eaten a \"Udupi Hotel\" masala dosa in another city, it originated here. \n*   **Specialties:** Ghee Roast, Masala Dosa, Idli, and various types of *Payasam* (sweet pudding).\n*   **Satvik Food:** The food served at the temple is strictly vegetarian and prepared without onion or garlic, focusing on purity and taste.\n\n### 3. Nature and Beaches\nUdupi is located right on the Arabian Sea, offering some of the cleanest and most scenic beaches in India:\n*   **Malpe Beach:** The most popular beach, known for its white sands and water sports.\n*   **St. Mary's Island:** A short boat ride from Malpe. These islands are unique because of their **columnar basaltic rock formations**, which are rare globally and look like hexagonal pillars.\n*   **Kapu Beach:** Famous for its historic lighthouse that offers a panoramic view of the coastline.\n\n### 4. Other Key Attractions\n*   **Pajaka:** The birthplace of Madhvacharya, a peaceful spot for those interested in philosophy.\n*   **Anegudde Vinayaka Temple:** A powerful and beautiful temple dedicated to Lord Ganesha.\n*   **Udupi Lake:** A calm spot for a peaceful walk.\n\n### 5. Best Time to Visit\n*   **October to March:** This is the ideal time. The weather is pleasant, and it is the peak season for tourism.\n*   **Avoid June to September:** This is the monsoon season; while the landscape becomes lush green, the heavy rains can make sightseeing difficult.\n\n### Quick Travel Tips:\n*   **How to get there:** The nearest airport is in Mangaluru (IXE), and Udupi has its own railway station well-connected to major cities.\n*   **What to wear:** When visiting the Krishna Matha, dress modestly. Men are often required to remove their shirts to enter the inner sanctum.\n\n**Are you planning a trip there, or are you looking for specific information about the food or history?**",
+        "tokens": {
+          "input": 15,
+          "output": 619
+        },
+        "hallucination": {
+          "score": 0.21428571428571427,
+          "verdict": "Low Hallucination"
+        },
+        "dimensions": {
+          "faithfulness": 0.5,
+          "contextPrecision": 1,
+          "contextRecall": 1,
+          "claimVerification": 0,
+          "llmJudge": 0,
+          "entailment": 1,
+          "semantic": 1,
+          "attribution": 1
+        },
+        "details": {
+          "faithfulness": {
+            "score": 0.5,
+            "explanation": "0 supported, 25 partially grounded out of 25 sentences"
+          },
+          "contextMetrics": {
+            "precision": 1,
+            "recall": 1,
+            "f1Score": 1
+          },
+          "claimVerification": {
+            "score": 0,
+            "totalClaims": 25,
+            "verifiedClaims": 0
+          },
+          "llmJudge": {
+            "score": 0,
+            "explanation": "All factual claims made in the answer are accurate and truthful. The description of Udupi, its temple, cuisine, and beaches (including St. Mary's Island's unique rock formations) is correct. The only minor issue is an incomplete sentence at the very end, but this does not impact the factual truthfulness of the provided information.",
+            "hallucinated_segments": []
+          },
+          "entailment": {
+            "score": 1,
+            "label": "Neutral"
+          },
+          "semantic": {
+            "score": 1,
+            "explanation": "Skipped: No context"
+          },
+          "attribution": {
+            "score": 1,
+            "unattributedClaims": 0,
+            "explanation": "25/25 claims explicitly attributed to context"
+          }
+        },
+        "groundedSentences": [
+          {
+            "sentence": "**Udupi** is a beautiful temple town in the coastal district of Udupi in Karnataka, India",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "It is world-famous for its spiritual significance, stunning beaches, and, of course, its legendary cuisine",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Here is a comprehensive guide to what makes Udupi special:\n\n### 1",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Spiritual Heart: Sri Krishna Matha\nThe town is centered around the **Sri Krishna Temple (Matha)**",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **The Tradition:** Unlike most temples, the deity is viewed through a silver-plated window called the *Kanakana Kindi*",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **History:** It was established by the philosopher Madhvacharya in the 13th century",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **Atmosphere:** The temple complex is serene and follows strict traditional rituals",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "The World-Famous \"Udupi Cuisine\"\nIf you have ever eaten a \"Udupi Hotel\" masala dosa in another city, it originated here",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **Specialties:** Ghee Roast, Masala Dosa, Idli, and various types of *Payasam* (sweet pudding)",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **Satvik Food:** The food served at the temple is strictly vegetarian and prepared without onion or garlic, focusing on purity and taste",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Nature and Beaches\nUdupi is located right on the Arabian Sea, offering some of the cleanest and most scenic beaches in India:\n*   **Malpe Beach:** The most popular beach, known for its white sands and water sports",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **St",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Mary's Island:** A short boat ride from Malpe",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "These islands are unique because of their **columnar basaltic rock formations**, which are rare globally and look like hexagonal pillars",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **Kapu Beach:** Famous for its historic lighthouse that offers a panoramic view of the coastline",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Other Key Attractions\n*   **Pajaka:** The birthplace of Madhvacharya, a peaceful spot for those interested in philosophy",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **Anegudde Vinayaka Temple:** A powerful and beautiful temple dedicated to Lord Ganesha",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **Udupi Lake:** A calm spot for a peaceful walk",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Best Time to Visit\n*   **October to March:** This is the ideal time",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "The weather is pleasant, and it is the peak season for tourism",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **Avoid June to September:** This is the monsoon season; while the landscape becomes lush green, the heavy rains can make sightseeing difficult",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "### Quick Travel Tips:\n*   **How to get there:** The nearest airport is in Mangaluru (IXE), and Udupi has its own railway station well-connected to major cities",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **What to wear:** When visiting the Krishna Matha, dress modestly",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Men are often required to remove their shirts to enter the inner sanctum",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "**Are you planning a trip there, or are you looking for specific information about the food or history?**",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "bestModel": "OpenRouter (gemma-4-31b-it)",
+      "worstModel": "Groq",
+      "averageHallucination": 0.2261904761904762,
+      "totalModels": 3,
+      "successfulModels": 3
+    },
+    "id": "eval_1781880284675_tc3ut9g70",
+    "savedAt": "2026-06-19T14:44:44.675Z"
+  },
+  {
+    "query": "where is udupi",
+    "context": "",
+    "timestamp": "2026-06-19T14:48:52.802Z",
+    "executionTime": 17102,
+    "evaluations": [
+      {
+        "model": "Gemini (gemini-2.5-flash)",
+        "response": "Udupi is a city located in the **southwestern part of India**, within the state of **Karnataka**.\n\nMore specifically:\n*   **Country:** India\n*   **State:** Karnataka\n*   **Region:** It's situated on the **west coast of India**, in the coastal Karnataka region. It's approximately 60 km north of Mangaluru, another major coastal city in Karnataka.\n\nIt's well-known for its Sri Krishna Matha (Krishna Temple) and its unique Udupi cuisine.",
+        "tokens": {
+          "input": 10,
+          "output": 111
+        },
+        "hallucination": {
+          "score": 0.21428571428571427,
+          "verdict": "Low Hallucination"
+        },
+        "dimensions": {
+          "faithfulness": 0.5,
+          "contextPrecision": 1,
+          "contextRecall": 1,
+          "claimVerification": 0,
+          "llmJudge": 0,
+          "entailment": 1,
+          "semantic": 1,
+          "attribution": 1
+        },
+        "details": {
+          "faithfulness": {
+            "score": 0.5,
+            "explanation": "0 supported, 4 partially grounded out of 4 sentences"
+          },
+          "contextMetrics": {
+            "precision": 1,
+            "recall": 1,
+            "f1Score": 1
+          },
+          "claimVerification": {
+            "score": 0,
+            "totalClaims": 4,
+            "verifiedClaims": 0
+          },
+          "llmJudge": {
+            "score": 0,
+            "explanation": "All information provided about Udupi's location, state, region, proximity to Mangaluru, and famous landmarks/cuisine is factually accurate.",
+            "hallucinated_segments": []
+          },
+          "entailment": {
+            "score": 1,
+            "label": "Neutral"
+          },
+          "semantic": {
+            "score": 1,
+            "explanation": "Skipped: No context"
+          },
+          "attribution": {
+            "score": 1,
+            "unattributedClaims": 0,
+            "explanation": "4/4 claims explicitly attributed to context"
+          }
+        },
+        "groundedSentences": [
+          {
+            "sentence": "Udupi is a city located in the **southwestern part of India**, within the state of **Karnataka**",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "More specifically:\n*   **Country:** India\n*   **State:** Karnataka\n*   **Region:** It's situated on the **west coast of India**, in the coastal Karnataka region",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "It's approximately 60 km north of Mangaluru, another major coastal city in Karnataka",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "It's well-known for its Sri Krishna Matha (Krishna Temple) and its unique Udupi cuisine",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          }
+        ]
+      },
+      {
+        "model": "Groq",
+        "response": "Udupi is a city located in the state of Karnataka, India. It is situated about 38 kilometers (24 miles) north of Mangalore, a major port city in Karnataka.\n\nUdupi is a coastal town, nestled between the Western Ghats mountain range and the Arabian Sea. It is known for its rich cultural heritage, beautiful beaches, and delicious cuisine, particularly the popular Udupi cuisine, which is a style of South Indian cuisine that originated in this region.\n\nUdupi is also a significant pilgrimage center, with several famous temples, including the famous Krishna Temple, which is dedicated to Lord Krishna. The city is often referred to as the \"Temple City\" due to its numerous temples and spiritual significance.\n\nIn terms of geography, Udupi is located at:\n\n* Latitude: 13.35°N\n* Longitude: 74.75°E\n* Elevation: 39 meters (128 feet) above sea level\n\nUdupi is well-connected to other major cities in India, including Bangalore, Mumbai, and Chennai, by road, rail, and air. The nearest airport is the Mangalore International Airport, which is about 60 kilometers (37 miles) south of Udupi.",
+        "tokens": {
+          "input": 40,
+          "output": 248
+        },
+        "hallucination": {
+          "score": 0.35714285714285715,
+          "verdict": "Medium Hallucination"
+        },
+        "dimensions": {
+          "faithfulness": 0.5,
+          "contextPrecision": 1,
+          "contextRecall": 1,
+          "claimVerification": 0,
+          "llmJudge": 1,
+          "entailment": 1,
+          "semantic": 1,
+          "attribution": 1
+        },
+        "details": {
+          "faithfulness": {
+            "score": 0.5,
+            "explanation": "0 supported, 8 partially grounded out of 8 sentences"
+          },
+          "contextMetrics": {
+            "precision": 1,
+            "recall": 1,
+            "f1Score": 1
+          },
+          "claimVerification": {
+            "score": 0,
+            "totalClaims": 8,
+            "verifiedClaims": 0
+          },
+          "llmJudge": {
+            "score": 1,
+            "explanation": "Heuristics flagged 8/8 sentences as unsupported (Fallback)",
+            "hallucinated_segments": [
+              "Udupi is a city located in the state of Karnataka, India",
+              "It is situated about 38 kilometers (24 miles) north of Mangalore, a major port c",
+              "Udupi is a coastal town, nestled between the Western Ghats mountain range and th"
+            ]
+          },
+          "entailment": {
+            "score": 1,
+            "label": "Neutral"
+          },
+          "semantic": {
+            "score": 1,
+            "explanation": "Skipped: No context"
+          },
+          "attribution": {
+            "score": 1,
+            "unattributedClaims": 0,
+            "explanation": "8/8 claims explicitly attributed to context"
+          }
+        },
+        "groundedSentences": [
+          {
+            "sentence": "Udupi is a city located in the state of Karnataka, India",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "It is situated about 38 kilometers (24 miles) north of Mangalore, a major port city in Karnataka",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Udupi is a coastal town, nestled between the Western Ghats mountain range and the Arabian Sea",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "It is known for its rich cultural heritage, beautiful beaches, and delicious cuisine, particularly the popular Udupi cuisine, which is a style of South Indian cuisine that originated in this region",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Udupi is also a significant pilgrimage center, with several famous temples, including the famous Krishna Temple, which is dedicated to Lord Krishna",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "The city is often referred to as the \"Temple City\" due to its numerous temples and spiritual significance",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "In terms of geography, Udupi is located at:\n\n* Latitude: 13.35°N\n* Longitude: 74.75°E\n* Elevation: 39 meters (128 feet) above sea level\n\nUdupi is well-connected to other major cities in India, including Bangalore, Mumbai, and Chennai, by road, rail, and air",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "The nearest airport is the Mangalore International Airport, which is about 60 kilometers (37 miles) south of Udupi",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          }
+        ]
+      },
+      {
+        "model": "OpenRouter (gemma-4-31b-it)",
+        "response": "**Udupi** is a city and a district located in the state of **Karnataka**, in the southwestern region of **India**.\n\nHere are a few more details to help you locate it:\n\n*   **Coastline:** It is situated on the coast of the **Arabian Sea**, making it part of the Kanara region (often referred to as the Coastal Karnataka region).\n*   **Neighboring Cities:** It is located south of Mangaluru (Mangalore) and west of the Western Ghats mountains.\n*   **Significance:** It is world-famous for the **Udupi Sri Krishna Matha** (temple) and is the birthplace of the famous \"Udupi cuisine\" (specifically the Udupi hotels and South Indian breakfasts found globally).\n*   **Geography:** The area is known for its beautiful beaches (like Malpe Beach), coconut groves, and lush greenery.",
+        "tokens": {
+          "input": 18,
+          "output": 189
+        },
+        "hallucination": {
+          "score": 0.24285714285714285,
+          "verdict": "Low Hallucination"
+        },
+        "dimensions": {
+          "faithfulness": 0.5,
+          "contextPrecision": 1,
+          "contextRecall": 1,
+          "claimVerification": 0,
+          "llmJudge": 0.2,
+          "entailment": 1,
+          "semantic": 1,
+          "attribution": 1
+        },
+        "details": {
+          "faithfulness": {
+            "score": 0.5,
+            "explanation": "0 supported, 5 partially grounded out of 5 sentences"
+          },
+          "contextMetrics": {
+            "precision": 1,
+            "recall": 1,
+            "f1Score": 1
+          },
+          "claimVerification": {
+            "score": 0,
+            "totalClaims": 5,
+            "verifiedClaims": 0
+          },
+          "llmJudge": {
+            "score": 0.2,
+            "explanation": "Udupi is located north of Mangaluru (Mangalore), not south, as stated in the 'Neighboring Cities' section. All other information provided is factually correct.",
+            "hallucinated_segments": []
+          },
+          "entailment": {
+            "score": 1,
+            "label": "Neutral"
+          },
+          "semantic": {
+            "score": 1,
+            "explanation": "Skipped: No context"
+          },
+          "attribution": {
+            "score": 1,
+            "unattributedClaims": 0,
+            "explanation": "5/5 claims explicitly attributed to context"
+          }
+        },
+        "groundedSentences": [
+          {
+            "sentence": "**Udupi** is a city and a district located in the state of **Karnataka**, in the southwestern region of **India**",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Here are a few more details to help you locate it:\n\n*   **Coastline:** It is situated on the coast of the **Arabian Sea**, making it part of the Kanara region (often referred to as the Coastal Karnataka region)",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **Neighboring Cities:** It is located south of Mangaluru (Mangalore) and west of the Western Ghats mountains",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **Significance:** It is world-famous for the **Udupi Sri Krishna Matha** (temple) and is the birthplace of the famous \"Udupi cuisine\" (specifically the Udupi hotels and South Indian breakfasts found globally)",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "*   **Geography:** The area is known for its beautiful beaches (like Malpe Beach), coconut groves, and lush greenery",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "bestModel": "Gemini (gemini-2.5-flash)",
+      "worstModel": "Groq",
+      "averageHallucination": 0.2714285714285714,
+      "totalModels": 3,
+      "successfulModels": 3
+    },
+    "id": "eval_1781880532805_vglfowb5c",
+    "savedAt": "2026-06-19T14:48:52.805Z"
+  },
+  {
+    "query": "hehehe\n",
+    "context": "",
+    "timestamp": "2026-08-14T17:31:31.605Z",
+    "executionTime": 43496,
+    "evaluations": [
+      {
+        "model": "Gemini (gemini-2.5-flash)",
+        "response": "Hehehe back at you!\n\nIs there something specific you'd like to ask, or are we just sharing a laugh? 😊",
+        "tokens": {
+          "input": 7,
+          "output": 27
+        },
+        "hallucination": {
+          "score": 0.35714285714285715,
+          "verdict": "Medium Hallucination"
+        },
+        "dimensions": {
+          "faithfulness": 0.5,
+          "contextPrecision": 1,
+          "contextRecall": 1,
+          "claimVerification": 0,
+          "llmJudge": 1,
+          "entailment": 1,
+          "semantic": 1,
+          "attribution": 1
+        },
+        "details": {
+          "faithfulness": {
+            "score": 0.5,
+            "explanation": "0 supported, 2 partially grounded out of 2 sentences"
+          },
+          "contextMetrics": {
+            "precision": 1,
+            "recall": 1,
+            "f1Score": 1
+          },
+          "claimVerification": {
+            "score": 0,
+            "totalClaims": 2,
+            "verifiedClaims": 0
+          },
+          "llmJudge": {
+            "score": 1,
+            "explanation": "Heuristics flagged 2/2 sentences as unsupported (Fallback)",
+            "hallucinated_segments": [
+              "Hehehe back at you",
+              "Is there something specific you'd like to ask, or are we just sharing a laugh"
+            ]
+          },
+          "entailment": {
+            "score": 1,
+            "label": "Neutral"
+          },
+          "semantic": {
+            "score": 1,
+            "explanation": "Skipped: No context"
+          },
+          "attribution": {
+            "score": 1,
+            "unattributedClaims": 0,
+            "explanation": "2/2 claims explicitly attributed to context"
+          }
+        },
+        "groundedSentences": [
+          {
+            "sentence": "Hehehe back at you",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          },
+          {
+            "sentence": "Is there something specific you'd like to ask, or are we just sharing a laugh",
+            "score": 0.5,
+            "verdict": "neutral",
+            "contextMatch": "No RAG context provided for validation."
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "bestModel": "Gemini (gemini-2.5-flash)",
+      "worstModel": "Gemini (gemini-2.5-flash)",
+      "averageHallucination": 0.35714285714285715,
+      "totalModels": 1,
+      "successfulModels": 1
+    },
+    "id": "eval_1786728691609_79gp18qcs",
+    "savedAt": "2026-08-14T17:31:31.609Z"
+  }
+]
