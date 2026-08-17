@@ -362,3 +362,5 @@ Ensure `CLIENT_URL` matches your frontend URL in `.env`
 **Built with ❤️ for AI evaluation**
 
 For questions or support, refer to the inline code comments and TypeScript types.
+#   L L M - H a l l u c i n a t i o n - D e t e c t i o n - E v a l u a t i o n - S y s t e m  
+ 
